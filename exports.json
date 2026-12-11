@@ -143,19 +143,19 @@
       }
     }
   },
-  "Crusade": {
+  "Honor of the Pure": {
     "imageExports": {
       "front": {
-        "filePath": "images\\Crusade.jpg",
-        "hash": "76d6f6e579f7f296256fcf0e3746ead3eba61cd599de534c98517f58a6c14136"
+        "filePath": "images\\Honor of the Pure.jpg",
+        "hash": "e00f9e238250d5d254d9456ecb10b48e107d5f5a3c623375818f76faacad052d"
       }
     }
   },
-  "Ward of Lights": {
+  "Benevolent Blessing": {
     "imageExports": {
       "front": {
-        "filePath": "images\\Ward of Lights.jpg",
-        "hash": "871c4ea588ff581cf5cecbc4b67dc2301c10cc11ac34b0aaedd78df2f227896b"
+        "filePath": "images\\Benevolent Blessing.jpg",
+        "hash": "a5b9d91f503dbced291d05b51daa39d67ec619e640507944801cae1ca762475c"
       }
     }
   },
@@ -187,7 +187,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Brainstorm.jpg",
-        "hash": "ecc97c8afed32477fff937ad86efdba2216352bce9f63ee071f8d690181274e9"
+        "hash": "819d81a009007d111a6ff54bd697308801adcc77c4212f3b4e4dce8f2345fa9f"
       }
     }
   },
@@ -203,7 +203,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Spell Blast.jpg",
-        "hash": "687977a887edf5e37b525cfa18caaddbc0378033fef040520bd0a47ef2cf5cb0"
+        "hash": "9952482e18b28ba192f5863a49f377f7ccf355ffa523c65c8fca1046ea527866"
       }
     }
   },
@@ -219,7 +219,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Twiddle.jpg",
-        "hash": "da63312d0d0a68523864f8c97acf62e2dacf0b2b734f120d899eb049623fcd08"
+        "hash": "13b4f41a6445f413e2f86ecafe6ac5310126a6e0d756803c7b62066d0b3f967c"
       }
     }
   },
@@ -291,7 +291,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Braingeyser.jpg",
-        "hash": "b679125f5644cf1e090b1489e5c4799b1da075797e3f332a1eb719c3d326b6e6"
+        "hash": "095083266fda8207919c424cbfe355130e5738f5952220813a051f93e33cdeb7"
       }
     }
   },
@@ -331,7 +331,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Creature Bond.jpg",
-        "hash": "3a4b86cea85c2bb44f0018b761f42cc2ef29fc872411a3d70c0734f935ce0e56"
+        "hash": "ee279fa7cc8177e9af4bb6575db39a553c4d694380be8e41562f030b2b2cd9e2"
       }
     }
   },
@@ -371,7 +371,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Sanitarium Skeleton.jpg",
-        "hash": "ae55f0d0d2fe97a8924a519d9ef1361e066bfdc3a9935a817f9ddac07c77915a"
+        "hash": "36fefa40ddc3876db27f38cc465a6b41314962d6ab99f4b276be0c74824761b8"
       }
     }
   },
@@ -411,7 +411,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Royal Assassin.jpg",
-        "hash": "7cc21142c553a0a450b3a4ad1670692c4e97face48a2aff693c0db3b433353e3"
+        "hash": "ea53ad6734854a467f43d4a3d10f5fc48bc358c221b79af6b4812f265144b2f1"
       }
     }
   },
@@ -419,7 +419,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Wall of Bone.jpg",
-        "hash": "0d32a6a86fafa8fb4f58ec4fd8622ae5b837bfe588186436c245bc4be8b6dc07"
+        "hash": "7cce8a3e44f279232aaf91a7cc822e904b3a0734ecff30e35fe3798f3847cd67"
       }
     }
   },
@@ -443,7 +443,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Lord of the Pit.jpg",
-        "hash": "107bb14b71109e8c5eef0c7c7a6e87d91f69a5a120d37726bd7308817eda987a"
+        "hash": "b7a02f2edf8fbe4df7849c9af9ceef2670a88c2e8c29ad128d57c1fe7ad6aa14"
       }
     }
   },
@@ -451,7 +451,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Dark Ritual.jpg",
-        "hash": "8a62fb24532abad2fced38cd255523e5f296756404a99c4199237aaa1c8e0f0e"
+        "hash": "80ae8581ceeba4ef869343485e551be8bdef453c79e6a30461bf6de1d0b47d19"
       }
     }
   },
@@ -467,7 +467,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Terror.jpg",
-        "hash": "edc06c153ff9f548c8aca3fa5e1600997354d4d19d078cdba3d836be8d3c150e"
+        "hash": "740d62238efa6bcd4e70726accb6a21e1a31a1acf7a1543ff7e2fd1017434a95"
       }
     }
   },
@@ -475,7 +475,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Snuff Out.jpg",
-        "hash": "ed2971762d0f2af490498ea653b7d44eba680666915a097a37055771f234e4c4"
+        "hash": "2615672962701a5bbd618fb0474d7d85da5e64c00e9d1b9005038f11fe06e42b"
       }
     }
   },
@@ -491,7 +491,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Raise Dead.jpg",
-        "hash": "4fb26a4e356f3e97a9fe3fab95b26dd5ac77a74765e744d7c2b1335bc8e1cde0"
+        "hash": "8ba90c3e7400caf747a22ea52739c1dac8d5d71411ae5504938f3cbaef6873e4"
       }
     }
   },
@@ -499,7 +499,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Drain Life.jpg",
-        "hash": "dadd3923fb2af44fbdad1087cb6be3ae125270bc2adcdd6d9e126d7f724aa91b"
+        "hash": "13c1cdc23c13479fd4b362cfd3a3d73587b89e2bcd82ad4a82ef36543e9bec4e"
       }
     }
   },
@@ -547,7 +547,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Damnation.jpg",
-        "hash": "477cdb56cb444b968e34d6222b5521fd1e8f82c52d6efa746e18c2a7174eb63e"
+        "hash": "f6f9f7860b9a6617b81b573b303187c379891109afc5e07f5b8d7ffa7f18eb28"
       }
     }
   },
@@ -571,7 +571,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Evil Presence.jpg",
-        "hash": "f5374cda7285b04288c0e19bfdc57cb4a3b958e54169d9590c4459f313aa59cc"
+        "hash": "423af56937ccea89d7bdf34384ea1ff1f450f1a5ae4bea4c5dfcee4d27ec7123"
       }
     }
   },
@@ -579,15 +579,15 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Unholy Strength.jpg",
-        "hash": "21d22d4d6f128964cca6c1f137ba60674ed134ec62e1ac9555d1929b633c4ed4"
+        "hash": "dab88024fe1522aab8bc05870e4ca732d1dd2197a59515d43b8adccabf2a9772"
       }
     }
   },
-  "Animate Dead": {
+  "Reanimate": {
     "imageExports": {
       "front": {
-        "filePath": "images\\Animate Dead.jpg",
-        "hash": "d46b16bd58368863951cec287ae86b9ddee310ecc6c3e8a69406edec78ec15b8"
+        "filePath": "images\\Reanimate.jpg",
+        "hash": "63d0f625ab88e76a3e9e86c626e730498dc1c35fe9888145e40d0dab6d7e789a"
       }
     }
   },
@@ -635,7 +635,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Onakke Ogre.jpg",
-        "hash": "11299ca0890f4e27ae5057e656d9f8b7b8afc16f36d26e1aa13053379797f163"
+        "hash": "b13480e82185dbcb0978c0b5e60d83e93d7d6f8af73c91b7adb54d37e0b0d81b"
       }
     }
   },
@@ -659,7 +659,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Fire Elemental.jpg",
-        "hash": "87c53bd38018a7ab51a77bbe0268daab5ea895e1bbd665e7f72bb58832836dd1"
+        "hash": "f1d7c2c0711dec766f46f8eadbb29b7205770f3c0e2146940a2358543bd0d42c"
       }
     }
   },
@@ -667,7 +667,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Shivan Dragon.jpg",
-        "hash": "98d48c38450f3e5caad85ad3cf63eec52911787f600208c068e4e1760e2269cb"
+        "hash": "1bde01b18befacee8b2e80345f771641db4ed3c4afad37e43df3eed727d8c809"
       }
     }
   },
@@ -675,7 +675,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\False Orders.jpg",
-        "hash": "a223a7f6c5786ef95ea086fc77b24fcf954ae4b2cc973ca0f164494ebb21b1cd"
+        "hash": "71274e25617fe69c727365b62df195df26d919886c0a57f091d5dff7041a63e1"
       }
     }
   },
@@ -691,7 +691,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Shock.jpg",
-        "hash": "1f640d53bbfc1739d347804e4c37a597246d47f4134938d971a807efbc5a1bd5"
+        "hash": "7440b10315d8a756e7bd9d4b619854a4920ffdb740b330984fcd9d0c550e125c"
       }
     }
   },
@@ -731,7 +731,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Chain Lightning.jpg",
-        "hash": "2ffc2fc7ee23aeb07fe3e1b386241fe6f765a3492492afc9ba64dd19e2c239a8"
+        "hash": "877f122cedc20e2e5b2170528027f15960b2eee3c987e4c54a4fabc304b702bd"
       }
     }
   },
@@ -739,7 +739,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Disintegrate.jpg",
-        "hash": "ef77b3e2e046a0461337aee9671d6d7af5171e9b6e6f0508f56f75f5af639bac"
+        "hash": "914da242f22ac3aa5460e14d08d386ed6da26a3e8015fe7d5e46a92bc0d6a8ec"
       }
     }
   },
@@ -747,7 +747,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Earthquake.jpg",
-        "hash": "5544a3f7cb040e52c4eaa6f29870c07041a9aa13c4044da4388b29a147c6c367"
+        "hash": "29e463305230c1e93c2d3f0caff84b0059dc0d6e7b89b50cd588b9e1fe77a569"
       }
     }
   },
@@ -763,7 +763,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Flame Slash.jpg",
-        "hash": "2d756a2c3f64597c215344ddaa600ad3b04d475fc3846b9b8a43a6f7d3138022"
+        "hash": "4307f463a61db4e3b9a516a1fb5290b89445a988d4fb7c46c8442e8563328002"
       }
     }
   },
@@ -771,7 +771,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Stone Rain.jpg",
-        "hash": "570501a62a33a1c5719be7bc5aeaeaaaaef9aa8d5f89e4da8a9d4e2487bc519e"
+        "hash": "4b2b408d3fe5fb205867e81630bbf3d0c41334910f42a77dce40f9364268cc10"
       }
     }
   },
@@ -811,7 +811,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Manabarbs.jpg",
-        "hash": "482aa14be1d32dd15f8a98b7795dd055148976a45acce784b8637c315bf78ebe"
+        "hash": "9f0e93b7ee88407fa61d47ce0dc27ae5a3095cdcc0a1a710029c2fadee210c9a"
       }
     }
   },
@@ -851,7 +851,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Llanowar Elves.jpg",
-        "hash": "90fa946a271749788a45e11ac7ebe0da4a9612fe33ad5f0fae9595b2a4fbe45b"
+        "hash": "361f8d89f867133cdb4db230ab1bd59d9f65c254b87aa26b5c88583df5b370c0"
       }
     }
   },
@@ -915,7 +915,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Gigantosaurus.jpg",
-        "hash": "f05085320d5812127405b3c6f6084c8b772ae7c8ff41e44eb46a338e01b8c152"
+        "hash": "b702499639654a1d75eca8ff664224e8ddc96a72eda59169dc2400ac936c53f5"
       }
     }
   },
@@ -939,7 +939,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Giant Growth.jpg",
-        "hash": "3a3910dd2e87dbcecd05179ed7e6c3c66e5d104d6f6103769a73123a7d82c992"
+        "hash": "86c7d836b7f17ac57b0912ddd4c4045faaf50619fe2893a7525bccc803686cbe"
       }
     }
   },
@@ -963,7 +963,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Deconstruct.jpg",
-        "hash": "fbf8db06ae4b998c71dcafc68c9354d954cf7aafbdaa208a5fce137ea4dd83b3"
+        "hash": "220701644ddff63c980a998171581c46c0d499ccc863411585e160c2063cc418"
       }
     }
   },
@@ -971,7 +971,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Ice Storm.jpg",
-        "hash": "d63f7a2842a8abc7b6509a48028bf4c7c3cc80f926c3d1b4be1632d20ba54501"
+        "hash": "9e5daf0751bcb12af923fccf25ba09488a1e62b9ecd26cd41ff2ab7368eb3077"
       }
     }
   },
@@ -979,7 +979,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Mox Emerald.jpg",
-        "hash": "efe4890d08c19b546d28d80404e08a9e8435d4db8c1d589eb8a3c5c3f657aecc"
+        "hash": "bf59a6ac7702731859798f054081cdbaf555347f6a268dbc718d7394a76145d2"
       }
     }
   },
@@ -995,7 +995,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Web.jpg",
-        "hash": "fac914d1472e4110cd6e5ebb3489123d94fa7ddf77609173dd20f48e503e61e7"
+        "hash": "0feb2f8c79031aef23e1df1bb87c2b6e5e1f7b7deb4e20ed51f8e379a60ae031"
       }
     }
   },
@@ -1011,7 +1011,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Burnt Offering.jpg",
-        "hash": "65c76dd3f30a1537fb2646e838dac64844bbd7529e8240a6b952306707fda371"
+        "hash": "4d9199dac1f25055b10e148b5a7e80ae9b1f2ca3343b185cd166d67827bf2d09"
       }
     }
   },
@@ -1019,7 +1019,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Juggernaut.jpg",
-        "hash": "68c318280778d391ec10602abe3508efd92c87671f8b5ee21099f374048cd20f"
+        "hash": "dfc1dead273a626ef43d5f17e3a48639b4a656628f385a20ccbed9c6091006dc"
       }
     }
   },
@@ -1027,7 +1027,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Workhorse.jpg",
-        "hash": "d62b218822e454e5dd0330cec4284c10853e2706fbbff0488197df4f509f64f6"
+        "hash": "a61d687a8cf7fcd55c0643a3641ee3795f06adfa33926bc06e86fe5f4d1e741d"
       }
     }
   },
@@ -1035,7 +1035,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Lotus Petal.jpg",
-        "hash": "cc7265fddc67cf700fcd6feffb739df0dcf6540e053dd083acd992b82b69420f"
+        "hash": "979dac26bb2d59e11e80502adc1ef74682b789d680bc20de67117480c99ee262"
       }
     }
   },
@@ -1083,7 +1083,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Dragon's Claw.jpg",
-        "hash": "98f38f310e5a4ed0938875f582e3d707e9ac3f288e0db40d0cbffa052a1229b3"
+        "hash": "5a037e008b72289604af6b2aa6a8e1af8ec010db9f5382ecd274161267169301"
       }
     }
   },
@@ -1107,7 +1107,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Howling Mine.jpg",
-        "hash": "45ed17d80db62831673543c9a139b949f201cfe49776bd1c53646cfbe73b7f90"
+        "hash": "a647c66bf52752dc5e1a26199a43fe6142997991638731a073a83293fb942fd2"
       }
     }
   },
@@ -1171,7 +1171,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Gauntlet of Power.jpg",
-        "hash": "fd265616bc70161fb04b242b7a94cae7b51954703ed278da9478d399152b6c75"
+        "hash": "1875b8bc68a9e8c7edf32dedb390b6cd48ba89d62a79cea08d7770bd7cb8fca3"
       }
     }
   },
@@ -1203,7 +1203,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Underground Sea.jpg",
-        "hash": "137bdad7f4063c643d29f3cd9d2352efe1604f3679e43065870d2600c422cd2c"
+        "hash": "6872465d3d891289c7f6aac4f64874ebd1b6108c85aa4c3136722ea148b6339e"
       }
     }
   },
@@ -1243,7 +1243,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Taiga.jpg",
-        "hash": "52e18335f2e61055e16d3ba740c725e5d868fa49609ec7dbc64abd6cff0cfd02"
+        "hash": "55f984fd35b41e1c31c2ccd062777e04460ed06bfed20d89cd07f440453c53c9"
       }
     }
   },
@@ -1251,7 +1251,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Savannah.jpg",
-        "hash": "b637d696762031715c4053af7d092e469892734f18b9255d8ab419588639460c"
+        "hash": "0cecbeb1dc4003891e75ade21b6af234592c459deb49954c1906c37bb526999c"
       }
     }
   },
@@ -1307,7 +1307,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Overgrown Tomb.jpg",
-        "hash": "a0f1a44504da7623851bd491447519f018048ce306e838c9fbb9210f3d0087e0"
+        "hash": "cbd546984d804315845a9e0153299761b059c4c5d52987513c69132793cd62d8"
       }
     }
   },
@@ -1315,7 +1315,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Plateau.jpg",
-        "hash": "9a5d529fa800fa1fa8bd87c0a8fc8ddfee19cfefed542ccd42296f5e70bb1b72"
+        "hash": "4509186b5d6ac956efca36abedf230c3f72441b55dce183c5e326334a354d959"
       }
     }
   },
@@ -1323,7 +1323,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Sacred Foundry.jpg",
-        "hash": "ab45cd03fda8ffa0e72635b6c7ffdc752ebd19f34a553cd164141570d1215334"
+        "hash": "6cb916a5a66e65f789aadd70992bc55c2c17be38de3a31e6e8068c79139c43fd"
       }
     }
   },
@@ -1339,7 +1339,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Tropical Island.jpg",
-        "hash": "cb8661aa11f550278d627114c2e51996e12f2fbe54e9b745b206a810200c32a1"
+        "hash": "8d2dd1dbe707b3cfd933795c0252693045b2e15c3aa07f85b5e40688fbe9b65e"
       }
     }
   },
@@ -1371,7 +1371,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Primeval Titan.jpg",
-        "hash": "b1380c386bcf5b58d86ab4c9ec0ef3329bfe91fd8807d600054242689aa1b3df"
+        "hash": "da5be39b930a254bfd034313bb48de9071a8cf46cd1a977e54183d52faf92e24"
       }
     }
   },
@@ -1387,7 +1387,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Abyssal Persecutor.jpg",
-        "hash": "6a8e3a86cf52d35110cf7874c76eb5a8c22134afef6d2f71f5581715d25ef6fa"
+        "hash": "7ce8c3c88c6c664104510ba6eef5fd956eb7f90c1bf13f312124bfaeb043234b"
       }
     }
   },
@@ -1403,7 +1403,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Red Elemental Blast.jpg",
-        "hash": "cec2ed2044a90dd80fcc8dcbd2b04aeaf74e43c407cd2ddeddcc522c12d966c1"
+        "hash": "b28cbd8ae82e0a16bb17c8487ae65463bae29726e66f37ea1d2d9cccd2bc18dd"
       }
     }
   },
@@ -1467,7 +1467,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Esper Sentinel.jpg",
-        "hash": "15769d0ed9ad17ebe8dc362f1fadeb6c7d75d97e08daa6507f78eaedf2c2781f"
+        "hash": "ca749b042fa9435ee5f24de6341a12c010768f6b4aebc4c523a2bab86a1ac1ae"
       }
     }
   },
@@ -1499,7 +1499,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Banisher Priest.jpg",
-        "hash": "3e668cdd7ac38c5a65abb205e59d41d6fd9c13eeaf5dc22ccdf01a496b3ab71f"
+        "hash": "296ae2415d90b01ddc4f26cf225e419a553331b89541aaf49a35e3f8bc78a6f5"
       }
     }
   },
@@ -1515,7 +1515,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Flickerwisp.jpg",
-        "hash": "f16618010addf2aa61488cd04f1046fd00e2c7f54caab51afebd1eebdee31844"
+        "hash": "9c463fa85293e62cd33631a2e9726d8b392ceb4c8d087bfd34899ad90ba13f46"
       }
     }
   },
@@ -1523,7 +1523,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Spirited Companion.jpg",
-        "hash": "11aa2ec8709c96c3ce1809a9c95013f3989efd609ca9821e55083e24a496a084"
+        "hash": "46715ee0466b74bd570221ac42eb3abd9fb4110fedce093de4600b8edf4f9666"
       }
     }
   },
@@ -1539,7 +1539,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Kor Skyfisher.jpg",
-        "hash": "e3fd6c3e6ec84fa2a874e99dfd8ee19bf6b2250f66266893c8c1d5121b8d82e4"
+        "hash": "fd8eafc18ed4e7d74adf890d85f3b8303a3a66784da021b6617449270a86ed69"
       }
     }
   },
@@ -1595,7 +1595,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Man-o'-War.jpg",
-        "hash": "dfe416d20499bf5c96598b2ef87940d326edffafddabdf1f8aca889b0533d175"
+        "hash": "98ac31645f81122b01f01b331851a11f66875aaa6560bf92f0f34f115bb9723b"
       }
     }
   },
@@ -1635,7 +1635,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Shriekmaw.jpg",
-        "hash": "5ef1eee746e383523af11ad0e0acdec4d5ea185a28fbc4e7d7e62b0d6a285472"
+        "hash": "63ba4e139c06f071618ab7e05ab102271a74e15a56b83878c6a5b30e61c006af"
       }
     }
   },
@@ -1651,7 +1651,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Phyrexian Rager.jpg",
-        "hash": "87640615384b9583d2afd3dac1527feb2c493c6531599921c113304d4223c704"
+        "hash": "57386f4aa861bfaa66bbd770f6f1d1c7cf68092dfcb34ca8f237328b6439f2cd"
       }
     }
   },
@@ -1683,7 +1683,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Fury.jpg",
-        "hash": "fbba6ac6725674d83f0a0404fe2039eab5c7a21b5315b451cd8239e9aa580a8a"
+        "hash": "3330424f2ac38eaf603aacaf3595ab48133a8d4b066d4fc767c9af99248c68dd"
       }
     }
   },
@@ -1691,7 +1691,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Grief.jpg",
-        "hash": "48e4a756d1b153ae2d9f7254462bdf74e3f6f6dc670d0c741ff21d76f7ab30f4"
+        "hash": "0214cd51c7592f6c79aa4ded96880f793e752aaee028e1cc9938498bbd8d7de2"
       }
     }
   },
@@ -1699,7 +1699,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Subtlety.jpg",
-        "hash": "cca687777f5d90bc5aec6694d54e55e78dfaad6c02ddc1ed6b5f3eae68fa5339"
+        "hash": "91a3637a941b8884f5ae34871d293f691745184201b015cf2dc6696eb991d11f"
       }
     }
   },
@@ -1731,7 +1731,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Ember Hauler.jpg",
-        "hash": "eec1970e76c7df537a040a065caba19359341084947dcca5c4dd9d37d64ce647"
+        "hash": "8acc2e90b84e00074093f5aaeaaf06d66de81ade349947e9844966cdb35eb329"
       }
     }
   },
@@ -1779,7 +1779,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Beast Whisperer.jpg",
-        "hash": "639076358c120c0b2774812138baf42c61801d1a4232c84d56a8b02bb18e3958"
+        "hash": "baf09f09b6ef47ccb483373cc91add1ea09d94e52edc2a2e53b78ffd3cd8f74e"
       }
     }
   },
@@ -1811,7 +1811,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Sakura-Tribe Elder.jpg",
-        "hash": "34cc7d5ad6271760819e50545e0152c48c927f08ca4e3d21979d41a2fac34ea1"
+        "hash": "b2781d41387a8ca8b24565a2fa5ffcab6754c5fd0accab52f3f878d8930c9b80"
       }
     }
   },
@@ -1819,7 +1819,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Llanowar Visionary.jpg",
-        "hash": "5eac5b8d4fad2027ebe3d1a51c03455b8196082ae26de7cff19d4f8f91bd7431"
+        "hash": "2aa9fcad312e8bf70f5d01dfb8a17dbf0bd441976055294ce7d3c97e772f2ecb"
       }
     }
   },
@@ -1859,7 +1859,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Suntail Hawk.jpg",
-        "hash": "86783bbc757bd9e8f6c6ac93e6af73a4b664ba48a56427d16d1f6633121fab6e"
+        "hash": "f29481e5d6941ff1bc7b706a4cf35c0097b746fd6a95c0f5ee347cc090493764"
       }
     }
   },
@@ -1867,7 +1867,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Lifelink.jpg",
-        "hash": "1b4772d775f2b7a74952f842e57babc020d0dcb9d9d2010efb27750e62e44706"
+        "hash": "a0eccaa2a0f81a20c293df3e4b96107616762814e99aa6f3e69013e841e0097f"
       }
     }
   },
@@ -1891,7 +1891,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Ponder.jpg",
-        "hash": "12d827d8981721072e7b9ae5928925916d92d2600820f017318187f36fd6b63d"
+        "hash": "4fa4389c72dce96d935abeba2b931b972317cf1d9c9bdea4014b85218715924b"
       }
     }
   },
@@ -1915,7 +1915,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Concentrate.jpg",
-        "hash": "d51c987e3d1e7971bcdd5758bcaa2675f32f778119db27ba3ddf5f07332d104e"
+        "hash": "f09d3cb809cfaa65347b095bd06f5545be2403338f6cbc4afef34093abf98b0f"
       }
     }
   },
@@ -1923,15 +1923,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Time Walk.jpg",
-        "hash": "ccc4be6f15ea27955c2d8d629cf79b49f1c14c7eed3750a2833d141febc1f5a5"
-      }
-    }
-  },
-  "blank": {
-    "imageExports": {
-      "front": {
-        "filePath": "images\\blank.jpg",
-        "hash": "5dfde273eaed5c9645b8fa625615373ef7a93e22b369ada55cddc0408b1aa839"
+        "hash": "3e7f7926c505529c980f0e9721f9b6b5d50b7fbf617b3806551fe6558ffa4320"
       }
     }
   },
@@ -1939,7 +1931,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Smoke.jpg",
-        "hash": "00de1714dcb6a7bb99134c4cdb32e670b87c98250f97f21c42e0a6a327644258"
+        "hash": "f5973a82b0bdc6c6acbc991ba100a558e8bcdcfa3339c3fea517945d8787e050"
       }
     }
   },
@@ -1955,23 +1947,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Anarchist.jpg",
-        "hash": "163c7541465dad099f5e34e5dffbe5d341c10a7d78ff9c256114d76e0ff6818e"
-      }
-    }
-  },
-  "Benevolent Blessing": {
-    "imageExports": {
-      "front": {
-        "filePath": "images\\Benevolent Blessing.jpg",
-        "hash": "a5b9d91f503dbced291d05b51daa39d67ec619e640507944801cae1ca762475c"
-      }
-    }
-  },
-  "Reanimate": {
-    "imageExports": {
-      "front": {
-        "filePath": "images\\Reanimate.jpg",
-        "hash": "58605f12f894f16704a0c5bc05abeaa1b464c6487999d6b92c522c605df5a8e7"
+        "hash": "ad9ee8accfdd2fd13412a888c00657d059c2275ed264a7cfebf51d86e3d38010"
       }
     }
   },
@@ -1979,7 +1955,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Raging Goblin.jpg",
-        "hash": "396237bd1571deb946074e04e00ac81977d6a1ddcd08400fd99f7ab1ae988002"
+        "hash": "6f3bd8f9b909fbc389c4227e011e8d2a476bab27a20240fd00d429eafa696035"
       }
     }
   },
@@ -1987,7 +1963,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Mogg Flunkies.jpg",
-        "hash": "b252500ddc406b480e3408c6d10a3ea6fddeb28d2e1706075e808551a890cf78"
+        "hash": "d6111fa2cae2c5a1d699eedb30842360b23ee98750f940490b43d0be20401592"
       }
     }
   },
@@ -2059,7 +2035,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Overrun.jpg",
-        "hash": "b4ae7bef9fe784c2c15bae9426236d225cfd795c98184c0918047c9b9da29c10"
+        "hash": "24c0fd6a676e9ebd915321705f2236853a562e636e3d65db401a3e3d335e2e5c"
       }
     }
   },
@@ -2067,7 +2043,7 @@
     "imageExports": {
       "front": {
         "filePath": "images\\Elvish Warrior.jpg",
-        "hash": "1a4c2a76f351088cdaedf9444950e478bb4b0af75e44523f9a3585868a6a56e2"
+        "hash": "90099c0b9048d4b0be588893952ae11e26fe4ee77f89e296f9c89ed89faab9b6"
       }
     }
   },
@@ -2100,14 +2076,6 @@
       "front": {
         "filePath": "images\\City of Brass.jpg",
         "hash": "29569f94f7fa38f9332157326d24e4d32c79aea9b2ff0b06d2c66ab2660e9188"
-      }
-    }
-  },
-  "Honor of the Pure": {
-    "imageExports": {
-      "front": {
-        "filePath": "images\\Honor of the Pure.jpg",
-        "hash": "e00f9e238250d5d254d9456ecb10b48e107d5f5a3c623375818f76faacad052d"
       }
     }
   }
